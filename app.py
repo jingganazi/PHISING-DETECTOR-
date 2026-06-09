@@ -17,8 +17,8 @@ st.set_page_config(
 # =========================
 # LOAD MODEL
 # =========================
-model = joblib.load("model/model_phishing.pkl")
-fitur_terpilih = joblib.load("model/fitur_terpilih.pkl")
+model = joblib.load("model_phishing.pkl")
+fitur_terpilih = joblib.load("fitur_terpilih.pkl")
 
 # =========================
 # CUSTOM CSS
